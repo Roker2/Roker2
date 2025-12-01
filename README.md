@@ -1,10 +1,11 @@
 ### Hi, I am Roker2
 
-- :man: My name is Dmitry
-- :computer: I usually work with C++17 and Qt, I have 2 years of experience with it
+- :man: My name is Dmitrij
+- :computer: I usually work with C++17 and Qt
 - 🤖 I am Android maintainer:
   - Xiaomi Redmi Note 4X Snapdragon
   - Realme 5 NFC
+  - Volla Phone 22
 - 📫 How to reach me: dimaminko2000@gmail.com
 - 💻 Job e-mail: roker2job@proton.me
 
