@@ -17,11 +17,11 @@ My games:
 My PC:
 - Intel Core i5 12400
 - Asus Prime H610-A D4
-- Kingston Fury 3200 8x2 GB
+- Kingston Fury 3200 16x2 GB
 - Samsung 980 512 GB
 - WD Black sn770 1024 GB
 - WD Blue 2 TB 7200
 - Zalman 650-EBT
 - Aerocool Qs-240
 - ID-Cooling SE-240-XT
-- Asus RX Radeon 6600
+- PowerColor RX Radeon 7800 XT
